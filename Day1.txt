@@ -1,0 +1,23 @@
+Apllication Development 
+
+
+UML Diagrams : Unified Modelling Language 
+Shows a different perspective of an application.
+
+Use Case : Shows the user and role based interactions with the application.
+=> Each user will have a different set of things to do.....
+=> Each user will have their own use case diagrams...
+
+
+
+Sequence Diagram : 
+
+
+
+
+
+
+
+
+
+
